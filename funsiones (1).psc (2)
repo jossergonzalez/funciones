@@ -1,0 +1,39 @@
+Funcion imprimir_nombre(dato)
+	Escribir  dato
+FinFuncion
+
+Funcion edad <- tomar_edad
+	Definir nombre Como Real
+	Escribir " escribir edad"
+	leer edad
+	
+FinFuncion
+
+Funcion año<- tomar_año
+	Definir año Como Real
+	Escribir " año"
+	leer año
+
+FinFuncion
+
+funcion Mes <- tomar_Mes
+	Definir Mes Como Caracter
+	escribir "mes"
+	Leer  Mes
+
+FinFuncion
+
+//codigo principal
+Algoritmo saludo
+	Definir nombre Como Real
+	Definir año Como Real
+	Definir mes Como caracter
+	
+	edad <- tomar_edad()
+	año<- tomar_año()
+	Mes <- tomar_Mes()
+	
+	Escribir " tu tienes ", edad " y naciste el " , año " del mes" ," "  Mes
+	
+FinAlgoritmo
+
